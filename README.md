@@ -39,7 +39,7 @@ Total: **8,921** lines of code across **36** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,397 · **Forks**: 373 · **Open issues**: 51 · **Contributors**: 25
+- **Stars**: 3,396 · **Forks**: 373 · **Open issues**: 51 · **Contributors**: 25
 
 ## Totals (cumulative)
 
@@ -49,12 +49,12 @@ Total: **8,921** lines of code across **36** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 0 | 1 | 7 | 0 | 4 | 1 |
-| 360d | 2025-12-05 | 1 | 12 | 13 | 1 | 16 | 10 |
-| last720d | 2024-12-10 | 1 | 77 | 18 | 20 | 31 | 195 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 0 | 1 | 4 | 0 | 3 | 1 |
+| 360d | 2025-12-06 | 1 | 11 | 13 | 1 | 16 | 10 |
+| last720d | 2024-12-11 | 1 | 77 | 18 | 18 | 31 | 194 |
 
 ## Improve this data
 
@@ -65,4 +65,4 @@ Install metadata for mcp-server-browserbase lives in the [x-cmd/install](https:/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:47:52Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:51:32Z._
